@@ -1,0 +1,8 @@
+streamlit
+langchain==1.2.9
+langchain-core==1.2.9
+langchain-groq==1.1.2
+chromadb
+beautifulsoup4
+requests
+pandas

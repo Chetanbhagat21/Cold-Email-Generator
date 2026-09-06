@@ -1,0 +1,21 @@
+skill,link
+Python,http://www.company.com/case-studies/python-financial-modeling
+Machine Learning,http://www.company.com/case-studies/ml-fraud-detection-system
+Deep Learning,http://www.company.com/case-studies/dl-image-recognition-ai
+Data Science,http://www.company.com/case-studies/ds-customer-churn-analysis
+DevOps,http://www.company.com/case-studies/devops-ci-cd-pipeline-automation
+AWS Cloud,http://www.company.com/case-studies/aws-serverless-architecture
+Azure Cloud,http://www.company.com/case-studies/azure-enterprise-data-warehouse
+Google Cloud (GCP),http://www.company.com/case-studies/gcp-bigquery-analytics
+Java,http://www.company.com/case-studies/java-scalable-e-commerce-platform
+Spring Boot,http://www.company.com/case-studies/springboot-microservices-api
+Go (Golang),http://www.company.com/case-studies/golang-high-performance-api
+React,http://www.company.com/case-studies/react-single-page-application
+Angular,http://www.company.com/case-studies/angular-dashboard-ui
+Vue.js,http://www.company.com/case-studies/vuejs-interactive-user-portal
+React Native,http://www.company.com/case-studies/reactnative-cross-platform-mobile-app
+Docker,http://www.company.com/case-studies/docker-containerization-strategy
+Kubernetes,http://www.company.com/case-studies/k8s-cluster-management
+SQL,http://www.company.com/case-studies/sql-database-optimization
+NoSQL (MongoDB),http://www.company.com/case-studies/mongodb-realtime-data-store
+JavaScript,http://www.company.com/case-studies/javascript-node-backend-services
